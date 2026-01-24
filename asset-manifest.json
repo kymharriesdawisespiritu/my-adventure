@@ -1,15 +1,17 @@
 {
   "files": {
     "main.css": "/my-adventure/static/css/main.3b71cc2a.css",
-    "main.js": "/my-adventure/static/js/main.ba77ad98.js",
+    "main.js": "/my-adventure/static/js/main.402845de.js",
+    "static/js/885.aee5c983.chunk.js": "/my-adventure/static/js/885.aee5c983.chunk.js",
     "static/js/453.83d2c6bc.chunk.js": "/my-adventure/static/js/453.83d2c6bc.chunk.js",
     "index.html": "/my-adventure/index.html",
     "main.3b71cc2a.css.map": "/my-adventure/static/css/main.3b71cc2a.css.map",
-    "main.ba77ad98.js.map": "/my-adventure/static/js/main.ba77ad98.js.map",
+    "main.402845de.js.map": "/my-adventure/static/js/main.402845de.js.map",
+    "885.aee5c983.chunk.js.map": "/my-adventure/static/js/885.aee5c983.chunk.js.map",
     "453.83d2c6bc.chunk.js.map": "/my-adventure/static/js/453.83d2c6bc.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3b71cc2a.css",
-    "static/js/main.ba77ad98.js"
+    "static/js/main.402845de.js"
   ]
 }
